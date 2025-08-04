@@ -1,16 +1,27 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Rachit Bansal</h1>
+<h3 align="center">VLSI Engineer | Enthusiast in Digital Design and Semiconductor Tech</h3>
 
-<!--
-**Rachit-2007/Rachit-2007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=rachitbansal&label=Profile%20views&color=0e75b6&style=flat" alt="rachitbansal" />
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 I’m currently working on **VLSI design and verification projects**
+
+- 🌱 I’m learning **SystemVerilog, UVM, RTL design, and physical design flows**
+
+- 💬 Ask me about **digital logic design, SoC architecture, or ASIC flow**
+
+---
+
+### 🛠 Tech Stack
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Language-Verilog-informational" />
+  <img src="https://img.shields.io/badge/SystemVerilog-UVM-blueviolet" />
+  <img src="https://img.shields.io/badge/Scripting-Python-informational" />
+  <img src="https://img.shields.io/badge/EDA-Tools-orange" />
+</p>
+
+---
